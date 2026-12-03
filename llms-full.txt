@@ -2498,7 +2498,7 @@ Full draw, steal chains, Three-Owner Rule locks, final swap — live or async. I
 ### Party — 9 to 30 players
 Perfect for: office teams, big family reunions, club holiday parties. One flat $19 covers everyone.
 Everything in Free, sized for the whole department: async across the week, spectator-plus for remote guests, 30-second gift and thank-you videos, and a party photo gallery where everyone posts pictures and comments. Party and Business games can add their own logo.
-### Business — 41 to 150 players
+### Business — 31 to 150 players
 Perfect for: whole-company holiday chaos, multi-office events, the all-hands that needs a scoreboard.
 Same engine, company scale. One event link, every office and time zone in one pile, and no per-seat math when the headcount wobbles between November and December. Adds 45-second gift and thank-you videos and the party photo gallery with comments. Party and Business games can add their own logo.
 ## Common pricing questions
@@ -2509,11 +2509,11 @@ Can we upgrade after we’ve started setting up? Yes. Until the game starts, the
 ## Stolen Elephants Pricing — FAQ
 The questions this page always raises.
 How much does Stolen Elephants cost?
-Free for up to 8 players. Party tier is $19 per event for 9–30 players, and Business tier is $99 per event for 41–150 players. Always per event — never per person or per month.
+Free for up to 8 players. Party tier is $19 per event for 9–30 players, and Business tier is $99 per event for 31–150 players. Always per event — never per person or per month.
 Is there a free plan?
 Yes — the full rulebook engine (draw, steals, Three-Owner Rule locks, final swap, live or async) is free for groups up to 8 players, with no time limit.
 What’s the difference between Party and Business tiers?
-Party covers 9–30 players at $19 per event, Business covers 41–150 at $99. Both include gift and thank-you videos and a party photo gallery where players post pictures and comment to each other and the host; Business allows longer videos (45 seconds instead of 30). Party and Business games can add their own logo.
+Party covers 9–30 players at $19 per event, Business covers 31–150 at $99. Both include gift and thank-you videos and a party photo gallery where players post pictures and comment to each other and the host; Business allows longer videos (45 seconds instead of 30). Party and Business games can add their own logo.
 What is the party photo gallery?
 On Party and Business games, every player can post photos to a shared gallery inside the game. Anyone in the game can comment, and the host can remove anything. The gallery is deleted with the rest of the game, 15 days after it ends.
 ## Ready to host?
