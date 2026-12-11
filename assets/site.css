@@ -137,3 +137,22 @@ ol.steps h3{margin:2px 0 4px;font-size:19px}
 .sources li{margin:8px 0;font-size:15.5px}
 .sources .note{font-size:15px;color:var(--muted);margin-top:12px}
 .crumbs .byline{color:#d9b9bb}
+/* Two big start buttons: on the red hero, green with a gold ring and gold with a green ring; on green callouts, red and gold. */
+.duo{display:flex;flex-wrap:wrap;gap:18px;margin-top:26px}
+.duo-btn{--btn:var(--evergreen);--fg:#fff;--ring:var(--gold);position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;background:var(--btn);color:var(--fg);font-family:"Baloo 2",sans-serif;font-weight:800;font-size:19px;line-height:1.15;text-decoration:none;box-shadow:0 0 0 4px var(--ring),0 8px 18px rgba(0,0,0,.28);transition:transform .18s ease,box-shadow .18s ease;animation:duo-glow 4.8s ease-in-out infinite}
+.duo-ss{--btn:var(--gold);--fg:var(--pine-deep);--ring:var(--evergreen);animation-delay:2.4s}
+.on-green .duo-we{--btn:var(--cranberry);--fg:#fff;--ring:var(--gold)}
+.on-green .duo-ss{--btn:var(--gold);--fg:var(--pine-deep);--ring:var(--cranberry)}
+.duo-btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.3),transparent);transform:skewX(-20deg);animation:duo-shine 9s ease-in-out infinite;pointer-events:none}
+.duo-ss::after{animation-delay:4.5s}
+.duo-btn:hover,.duo-btn:focus-visible{animation:none;transform:translateY(-2px) scale(1.02);box-shadow:0 0 0 5px var(--ring),0 12px 26px rgba(0,0,0,.34);outline:none;color:var(--fg)}
+.duo-ico{font-size:24px;display:inline-block}
+.duo-btn:hover .duo-ico,.duo-btn:focus-visible .duo-ico{animation:duo-wiggle .5s ease-in-out}
+@keyframes duo-glow{0%,100%{box-shadow:0 0 0 4px var(--ring),0 8px 18px rgba(0,0,0,.28)}50%{box-shadow:0 0 0 4px var(--ring),0 0 0 8px color-mix(in srgb,var(--ring) 22%,transparent),0 8px 18px rgba(0,0,0,.28)}}
+@keyframes duo-shine{0%,85%{left:-60%}100%{left:130%}}
+@keyframes duo-wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-14deg)}75%{transform:rotate(14deg)}}
+.duo a.duo-btn,.duo a.duo-btn:hover{color:var(--fg)}
+.duo-note{margin:14px 0 0;font-size:14.5px;color:rgba(255,255,255,.85)}
+.duo-note a{color:var(--gold)}
+@media (max-width:600px){.duo{flex-direction:column;gap:16px}.duo-btn{justify-content:center;font-size:18px;padding:15px 20px}}
+@media (prefers-reduced-motion:reduce){.duo-btn,.duo-btn::after,.duo-btn:hover .duo-ico{animation:none}.duo-btn:hover{transform:none}}
