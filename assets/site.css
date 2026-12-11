@@ -184,3 +184,34 @@ ol.steps h3{margin:2px 0 4px;font-size:19px}
 /* Wide tables scroll sideways on phones instead of widening the whole page. */
 @media (max-width:700px){main table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
 .navstart summary::after,.navstart summary::before{content:none!important;display:none!important}
+/* Gift Ideas page: the searchable gift list. */
+.finder{margin:8px 0 40px;position:relative;left:50%;width:min(1180px,calc(100vw - 40px));transform:translateX(-50%)}
+.finder h2{margin-bottom:12px}
+.fcount{font-size:.6em;color:var(--muted);font-weight:600}
+.ftools{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:12px}
+.ftools input,.ftools select{font:inherit;font-size:16px;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%}
+.ftools input:focus,.ftools select:focus{outline:3px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.fchips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.chip{font:inherit;font-size:14px;font-weight:700;padding:7px 13px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.chip span{font-weight:600;color:var(--muted);margin-left:2px}
+.chip:hover{border-color:var(--evergreen)}
+.chip.on{background:var(--evergreen);border-color:var(--evergreen);color:#fff;box-shadow:0 0 0 2px var(--gold)}
+.chip.on span{color:#d7efe4}
+.chip:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.fstatus{font-size:14px;color:var(--muted);margin:4px 0 14px}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
+.gcard{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.gcard[hidden]{display:none}
+.gart{font-size:34px;line-height:1;width:52px;height:52px;flex:none;display:flex;align-items:center;justify-content:center;background:var(--paper);border-radius:12px}
+.gbody{flex:1;min-width:0;display:flex;flex-direction:column;height:100%}
+.gtop{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.gcard h3{margin:0;font-size:17px;line-height:1.25}
+.gcat{margin:4px 0 0;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--evergreen)}
+.gcard .quip{margin:8px 0 2px;font-size:14.5px}
+.gcard .desc{margin:0 0 12px;font-size:14px}
+.gcard .buyrow{margin-top:auto}
+.fnone{background:#fff;border:1.5px dashed var(--line);border-radius:12px;padding:16px;text-align:center}
+.fclear{font:inherit;font-weight:700;background:none;border:0;color:var(--cranberry);cursor:pointer;text-decoration:underline}
+.aff-note{font-size:13px;color:var(--muted);margin-top:16px}
+.howpick{margin-top:12px;padding-top:28px;border-top:2px dashed var(--line)}
+@media (max-width:700px){.finder{width:100%;left:0;transform:none}.ftools{grid-template-columns:1fr 1fr}.ftools input{grid-column:1/-1}.ggrid{grid-template-columns:1fr}.fchips{flex-wrap:nowrap;overflow-x:auto;padding:3px 2px 8px;margin:0 -2px 6px;scrollbar-width:none}.fchips::-webkit-scrollbar{display:none}.chip{flex:none}}

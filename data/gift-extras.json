@@ -1,0 +1,597 @@
+{
+ "note": "Extra gift ideas that are not on a gift page (books). Read by the app's scripts/import-gift-ideas.js and the Gift Ideas page.",
+ "items": [
+  {
+   "title": "Culture Is the Strategy",
+   "author": "Annette Dowdle and Jeff Faber",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Improving culture can be easy... make the office great again!",
+   "description": "Why the way a team works together beats any plan on paper, with stories and tools leaders can use on Monday.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Culture+Is+the+Strategy+Annette+Dowdle+and+Jeff+Faber&i=stripbooks"
+    }
+   ],
+   "id": "book-culture-is-the-strategy"
+  },
+  {
+   "title": "Atomic Habits",
+   "author": "James Clear",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Tiny changes, remarkable steal count.",
+   "description": "The bestselling guide to building good habits and breaking bad ones, one small step at a time.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Atomic+Habits+James+Clear&i=stripbooks"
+    }
+   ],
+   "id": "book-atomic-habits"
+  },
+  {
+   "title": "Never Split the Difference",
+   "author": "Chris Voss",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Negotiation tips from an FBI hostage negotiator. Handy when someone eyes your gift.",
+   "description": "Field-tested tactics for any negotiation, from salaries to who gets the last cookie.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Never+Split+the+Difference+Chris+Voss&i=stripbooks"
+    }
+   ],
+   "id": "book-never-split-the-difference"
+  },
+  {
+   "title": "Good to Great",
+   "author": "Jim Collins",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "The book your boss quotes in every all-hands.",
+   "description": "A classic study of why some companies make the leap and others never do.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Good+to+Great+Jim+Collins&i=stripbooks"
+    }
+   ],
+   "id": "book-good-to-great"
+  },
+  {
+   "title": "Start with Why",
+   "author": "Simon Sinek",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "For the coworker who asks \"but why?\" in every meeting.",
+   "description": "How great leaders inspire action by starting with purpose.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Start+with+Why+Simon+Sinek&i=stripbooks"
+    }
+   ],
+   "id": "book-start-with-why"
+  },
+  {
+   "title": "Radical Candor",
+   "author": "Kim Scott",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Honest feedback, delivered kindly. Unlike your gift reviews.",
+   "description": "A practical guide to being a boss who cares personally and challenges directly.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Radical+Candor+Kim+Scott&i=stripbooks"
+    }
+   ],
+   "id": "book-radical-candor"
+  },
+  {
+   "title": "The Lean Startup",
+   "author": "Eric Ries",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Test small, learn fast, pivot to the better gift.",
+   "description": "The playbook for building products and companies by experimenting early and often.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Lean+Startup+Eric+Ries&i=stripbooks"
+    }
+   ],
+   "id": "book-the-lean-startup"
+  },
+  {
+   "title": "Thinking, Fast and Slow",
+   "author": "Daniel Kahneman",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Explains why everyone steals the same gift.",
+   "description": "A Nobel winner on the two systems that drive how we think and decide.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Thinking%2C+Fast+and+Slow+Daniel+Kahneman&i=stripbooks"
+    }
+   ],
+   "id": "book-thinking--fast-and-slow"
+  },
+  {
+   "title": "The Art of Spending Money",
+   "author": "Morgan Housel",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "A new one on spending well. Finally, a reason to keep the gift receipt.",
+   "description": "Recent release. The psychology of spending, and how simple choices lead to a richer life and more peace of mind about money.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Art+of+Spending+Money+Morgan+Housel&i=stripbooks"
+    }
+   ],
+   "id": "book-the-art-of-spending-money"
+  },
+  {
+   "title": "Superteams",
+   "author": "Ron Friedman",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "For the team that wants to be the one everyone else steals from.",
+   "description": "Recent release. The science and habits behind high-performing teams.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Superteams+Ron+Friedman&i=stripbooks"
+    }
+   ],
+   "id": "book-superteams"
+  },
+  {
+   "title": "Open to Work",
+   "author": "Ryan Roslansky and Aneesh Raman",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Career advice from LinkedIn, minus the humblebrags.",
+   "description": "Recent release. How to navigate careers and work in the age of AI.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Open+to+Work+Ryan+Roslansky+and+Aneesh+Raman&i=stripbooks"
+    }
+   ],
+   "id": "book-open-to-work"
+  },
+  {
+   "title": "The Infinity Machine",
+   "author": "Sebastian Mallaby",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "The AI race, told like a thriller.",
+   "description": "Recent release. Inside Google DeepMind and the race to build artificial intelligence.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Infinity+Machine+Sebastian+Mallaby&i=stripbooks"
+    }
+   ],
+   "id": "book-the-infinity-machine"
+  },
+  {
+   "title": "How to Win Friends and Influence People",
+   "author": "Dale Carnegie",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Helpful for convincing someone to steal the other gift instead.",
+   "description": "The classic on communication and building relationships at work and everywhere else.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=How+to+Win+Friends+and+Influence+People+Dale+Carnegie&i=stripbooks"
+    }
+   ],
+   "id": "book-how-to-win-friends-and-influence-people"
+  },
+  {
+   "title": "The 7 Habits of Highly Effective People",
+   "author": "Stephen R. Covey",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Habit 8: bring a gift people actually want.",
+   "description": "The classic on personal productivity and principle-centered leadership.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+7+Habits+of+Highly+Effective+People+Stephen+R.+Covey&i=stripbooks"
+    }
+   ],
+   "id": "book-the-7-habits-of-highly-effective-people"
+  },
+  {
+   "title": "The Psychology of Money",
+   "author": "Morgan Housel",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Explains why the $20 limit is always \"about $20.\"",
+   "description": "Short, sharp stories about how people really behave with money and make financial decisions.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Psychology+of+Money+Morgan+Housel&i=stripbooks"
+    }
+   ],
+   "id": "book-the-psychology-of-money"
+  },
+  {
+   "title": "Rich Dad Poor Dad",
+   "author": "Robert T. Kiyosaki",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "The money book half your office has opinions about.",
+   "description": "The classic on assets, cash flow and the basics of building wealth.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Rich+Dad+Poor+Dad+Robert+T.+Kiyosaki&i=stripbooks"
+    }
+   ],
+   "id": "book-rich-dad-poor-dad"
+  },
+  {
+   "title": "ReWork",
+   "author": "Jason Fried and David Heinemeier Hansson",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Fewer meetings, more stealing.",
+   "description": "A classic on running a lean small business and getting more done with less.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=ReWork+Jason+Fried+and+David+Heinemeier+Hansson&i=stripbooks"
+    }
+   ],
+   "id": "book-rework"
+  },
+  {
+   "title": "The One Minute Manager",
+   "author": "Ken Blanchard and Spencer Johnson",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Reads in an hour. Manages in a minute.",
+   "description": "The classic short guide to fast, simple, effective team management.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+One+Minute+Manager+Ken+Blanchard+and+Spencer+Johnson&i=stripbooks"
+    }
+   ],
+   "id": "book-the-one-minute-manager"
+  },
+  {
+   "title": "Who Moved My Cheese?",
+   "author": "Spencer Johnson",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Perfect for whoever just had their gift stolen.",
+   "description": "The classic parable about adapting to change at work and in life.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Who+Moved+My+Cheese%3F+Spencer+Johnson&i=stripbooks"
+    }
+   ],
+   "id": "book-who-moved-my-cheese"
+  },
+  {
+   "title": "The Automatic Millionaire",
+   "author": "David Bach",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Set it, forget it, get rich slowly.",
+   "description": "A classic one-step plan to save automatically and build personal wealth.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Automatic+Millionaire+David+Bach&i=stripbooks"
+    }
+   ],
+   "id": "book-the-automatic-millionaire"
+  },
+  {
+   "title": "The E-Myth Revisited",
+   "author": "Michael E. Gerber",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "For the coworker with a side hustle and big dreams.",
+   "description": "The classic on building systems so a small business can grow without you doing everything.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+E-Myth+Revisited+Michael+E.+Gerber&i=stripbooks"
+    }
+   ],
+   "id": "book-the-e-myth-revisited"
+  },
+  {
+   "title": "Project Hail Mary",
+   "author": "Andy Weir",
+   "category": "Page-Turning Books (Fiction)",
+   "priceText": "$10–$25",
+   "quip": "One astronaut, no memory, one shot at saving Earth. Good luck putting it down.",
+   "description": "A funny, clever space adventure from the author of The Martian.",
+   "art": "📖",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Project+Hail+Mary+Andy+Weir&i=stripbooks"
+    }
+   ],
+   "id": "book-project-hail-mary"
+  },
+  {
+   "title": "The Silent Patient",
+   "author": "Alex Michaelides",
+   "category": "Page-Turning Books (Fiction)",
+   "priceText": "$10–$25",
+   "quip": "The twist will get you. So will the steals.",
+   "description": "A psychological thriller about a woman who stops speaking after a shocking crime.",
+   "art": "📖",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Silent+Patient+Alex+Michaelides&i=stripbooks"
+    }
+   ],
+   "id": "book-the-silent-patient"
+  },
+  {
+   "title": "Lessons in Chemistry",
+   "author": "Bonnie Garmus",
+   "category": "Page-Turning Books (Fiction)",
+   "priceText": "$10–$25",
+   "quip": "A 1960s chemist turned TV cook. Witty and wildly giftable.",
+   "description": "A sharp, funny novel about a woman who refuses to play by the rules.",
+   "art": "📖",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Lessons+in+Chemistry+Bonnie+Garmus&i=stripbooks"
+    }
+   ],
+   "id": "book-lessons-in-chemistry"
+  },
+  {
+   "title": "The Thursday Murder Club",
+   "author": "Richard Osman",
+   "category": "Page-Turning Books (Fiction)",
+   "priceText": "$10–$25",
+   "quip": "Four retirees solve murders. Cozier than a heated blanket.",
+   "description": "A charming mystery set in an English retirement village.",
+   "art": "📖",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Thursday+Murder+Club+Richard+Osman&i=stripbooks"
+    }
+   ],
+   "id": "book-the-thursday-murder-club"
+  },
+  {
+   "title": "Tomorrow, and Tomorrow, and Tomorrow",
+   "author": "Gabrielle Zevin",
+   "category": "Page-Turning Books (Fiction)",
+   "priceText": "$10–$25",
+   "quip": "For the gamer who also cries at books.",
+   "description": "Two friends build video games together over thirty years in this moving novel.",
+   "art": "📖",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Tomorrow%2C+and+Tomorrow%2C+and+Tomorrow+Gabrielle+Zevin&i=stripbooks"
+    }
+   ],
+   "id": "book-tomorrow--and-tomorrow--and-tomorrow"
+  },
+  {
+   "title": "The Seven Husbands of Evelyn Hugo",
+   "author": "Taylor Jenkins Reid",
+   "category": "Page-Turning Books (Fiction)",
+   "priceText": "$10–$25",
+   "quip": "Old Hollywood glamour and secrets. Instant steal bait.",
+   "description": "A reclusive film icon finally tells the story of her life and loves.",
+   "art": "📖",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Seven+Husbands+of+Evelyn+Hugo+Taylor+Jenkins+Reid&i=stripbooks"
+    }
+   ],
+   "id": "book-the-seven-husbands-of-evelyn-hugo"
+  },
+  {
+   "title": "Remarkably Bright Creatures",
+   "author": "Shelby Van Pelt",
+   "category": "Page-Turning Books (Fiction)",
+   "priceText": "$10–$25",
+   "quip": "Yes, one of the narrators is an octopus. Trust us.",
+   "description": "A warm, funny novel about a widow, a lost young man and a very clever octopus.",
+   "art": "📖",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Remarkably+Bright+Creatures+Shelby+Van+Pelt&i=stripbooks"
+    }
+   ],
+   "id": "book-remarkably-bright-creatures"
+  },
+  {
+   "title": "Gone Girl",
+   "author": "Gillian Flynn",
+   "category": "Page-Turning Books (Fiction)",
+   "priceText": "$10–$25",
+   "quip": "The original \"you won't see it coming\" thriller.",
+   "description": "A marriage, a disappearance and two unreliable narrators.",
+   "art": "📖",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Gone+Girl+Gillian+Flynn&i=stripbooks"
+    }
+   ],
+   "id": "book-gone-girl"
+  },
+  {
+   "title": "Educated",
+   "author": "Tara Westover",
+   "category": "Page-Turning Books (Non-Fiction)",
+   "priceText": "$10–$25",
+   "quip": "A memoir that reads like a novel.",
+   "description": "Raised off the grid with no school, she went on to earn a PhD from Cambridge.",
+   "art": "📚",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Educated+Tara+Westover&i=stripbooks"
+    }
+   ],
+   "id": "book-educated"
+  },
+  {
+   "title": "The Wager",
+   "author": "David Grann",
+   "category": "Page-Turning Books (Non-Fiction)",
+   "priceText": "$10–$25",
+   "quip": "Shipwreck, mutiny and a courtroom fight. Non-fiction, somehow.",
+   "description": "The true story of an 18th-century British warship and the castaways who returned with very different tales.",
+   "art": "📚",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Wager+David+Grann&i=stripbooks"
+    }
+   ],
+   "id": "book-the-wager"
+  },
+  {
+   "title": "The Boys in the Boat",
+   "author": "Daniel James Brown",
+   "category": "Page-Turning Books (Non-Fiction)",
+   "priceText": "$10–$25",
+   "quip": "Underdogs, rowing and 1936 Olympic gold.",
+   "description": "Nine working-class young men take on the world in Berlin.",
+   "art": "📚",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Boys+in+the+Boat+Daniel+James+Brown&i=stripbooks"
+    }
+   ],
+   "id": "book-the-boys-in-the-boat"
+  },
+  {
+   "title": "Born a Crime",
+   "author": "Trevor Noah",
+   "category": "Page-Turning Books (Non-Fiction)",
+   "priceText": "$10–$25",
+   "quip": "Funny, sharp and impossible to put down.",
+   "description": "The comedian's stories of growing up in South Africa under and after apartheid.",
+   "art": "📚",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Born+a+Crime+Trevor+Noah&i=stripbooks"
+    }
+   ],
+   "id": "book-born-a-crime"
+  },
+  {
+   "title": "Bad Blood",
+   "author": "John Carreyrou",
+   "category": "Page-Turning Books (Non-Fiction)",
+   "priceText": "$10–$25",
+   "quip": "The startup scandal everyone at work will want to borrow.",
+   "description": "The inside story of Theranos and the reporting that brought it down.",
+   "art": "📚",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Bad+Blood+John+Carreyrou&i=stripbooks"
+    }
+   ],
+   "id": "book-bad-blood"
+  },
+  {
+   "title": "Into Thin Air",
+   "author": "Jon Krakauer",
+   "category": "Page-Turning Books (Non-Fiction)",
+   "priceText": "$10–$25",
+   "quip": "A gripping Everest story for the armchair adventurer.",
+   "description": "A first-hand account of the deadly 1996 Mount Everest disaster.",
+   "art": "📚",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Into+Thin+Air+Jon+Krakauer&i=stripbooks"
+    }
+   ],
+   "id": "book-into-thin-air"
+  },
+  {
+   "title": "Unbroken",
+   "author": "Laura Hillenbrand",
+   "category": "Page-Turning Books (Non-Fiction)",
+   "priceText": "$10–$25",
+   "quip": "An Olympic runner, a plane crash and an unbelievable survival.",
+   "description": "The true World War II story of Louis Zamperini.",
+   "art": "📚",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Unbroken+Laura+Hillenbrand&i=stripbooks"
+    }
+   ],
+   "id": "book-unbroken"
+  },
+  {
+   "title": "Shoe Dog",
+   "author": "Phil Knight",
+   "category": "Page-Turning Books (Non-Fiction)",
+   "priceText": "$10–$25",
+   "quip": "How Nike began, told by its founder. Part memoir, part business book.",
+   "description": "A candid story of risk, failure and building a global brand from a car trunk.",
+   "art": "📚",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Shoe+Dog+Phil+Knight&i=stripbooks"
+    }
+   ],
+   "id": "book-shoe-dog"
+  }
+ ]
+}
