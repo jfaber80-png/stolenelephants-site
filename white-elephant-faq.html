@@ -366,6 +366,15 @@ details a{font-weight:600}
   window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
   plausible.init()
 </script>
+<!-- Google Ads measurement: shows whether an ad click led to a game being created. Ad personalization is off, and it
+     is not loaded at all when the browser sends Global Privacy Control or Do Not Track. -->
+<script>
+  if (!navigator.globalPrivacyControl && navigator.doNotTrack !== '1') {
+    window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date()); gtag('config', 'AW-18599810485', { allow_ad_personalization_signals: false });
+    var gs = document.createElement('script'); gs.async = true; gs.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18599810485'; document.head.appendChild(gs);
+  }
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
