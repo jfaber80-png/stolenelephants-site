@@ -6,7 +6,7 @@
    "author": "Annette Dowdle and Jeff Faber",
    "category": "Business Books",
    "priceText": "$10–$25",
-   "quip": "Written by one of our own. We may be biased.",
+   "quip": "Improving culture can be easy... make the office great again!",
    "description": "Why the way a team works together beats any plan on paper, with stories and tools leaders can use on Monday.",
    "art": "💼",
    "links": [
@@ -128,6 +128,214 @@
     }
    ],
    "id": "book-thinking--fast-and-slow"
+  },
+  {
+   "title": "The Art of Spending Money",
+   "author": "Morgan Housel",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "A new one on spending well. Finally, a reason to keep the gift receipt.",
+   "description": "Recent release. The psychology of spending, and how simple choices lead to a richer life and more peace of mind about money.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Art+of+Spending+Money+Morgan+Housel&i=stripbooks"
+    }
+   ],
+   "id": "book-the-art-of-spending-money"
+  },
+  {
+   "title": "Superteams",
+   "author": "Ron Friedman",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "For the team that wants to be the one everyone else steals from.",
+   "description": "Recent release. The science and habits behind high-performing teams.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Superteams+Ron+Friedman&i=stripbooks"
+    }
+   ],
+   "id": "book-superteams"
+  },
+  {
+   "title": "Open to Work",
+   "author": "Ryan Roslansky and Aneesh Raman",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Career advice from LinkedIn, minus the humblebrags.",
+   "description": "Recent release. How to navigate careers and work in the age of AI.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Open+to+Work+Ryan+Roslansky+and+Aneesh+Raman&i=stripbooks"
+    }
+   ],
+   "id": "book-open-to-work"
+  },
+  {
+   "title": "The Infinity Machine",
+   "author": "Sebastian Mallaby",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "The AI race, told like a thriller.",
+   "description": "Recent release. Inside Google DeepMind and the race to build artificial intelligence.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Infinity+Machine+Sebastian+Mallaby&i=stripbooks"
+    }
+   ],
+   "id": "book-the-infinity-machine"
+  },
+  {
+   "title": "How to Win Friends and Influence People",
+   "author": "Dale Carnegie",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Helpful for convincing someone to steal the other gift instead.",
+   "description": "The classic on communication and building relationships at work and everywhere else.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=How+to+Win+Friends+and+Influence+People+Dale+Carnegie&i=stripbooks"
+    }
+   ],
+   "id": "book-how-to-win-friends-and-influence-people"
+  },
+  {
+   "title": "The 7 Habits of Highly Effective People",
+   "author": "Stephen R. Covey",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Habit 8: bring a gift people actually want.",
+   "description": "The classic on personal productivity and principle-centered leadership.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+7+Habits+of+Highly+Effective+People+Stephen+R.+Covey&i=stripbooks"
+    }
+   ],
+   "id": "book-the-7-habits-of-highly-effective-people"
+  },
+  {
+   "title": "The Psychology of Money",
+   "author": "Morgan Housel",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Explains why the $20 limit is always \"about $20.\"",
+   "description": "Short, sharp stories about how people really behave with money and make financial decisions.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Psychology+of+Money+Morgan+Housel&i=stripbooks"
+    }
+   ],
+   "id": "book-the-psychology-of-money"
+  },
+  {
+   "title": "Rich Dad Poor Dad",
+   "author": "Robert T. Kiyosaki",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "The money book half your office has opinions about.",
+   "description": "The classic on assets, cash flow and the basics of building wealth.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Rich+Dad+Poor+Dad+Robert+T.+Kiyosaki&i=stripbooks"
+    }
+   ],
+   "id": "book-rich-dad-poor-dad"
+  },
+  {
+   "title": "ReWork",
+   "author": "Jason Fried and David Heinemeier Hansson",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Fewer meetings, more stealing.",
+   "description": "A classic on running a lean small business and getting more done with less.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=ReWork+Jason+Fried+and+David+Heinemeier+Hansson&i=stripbooks"
+    }
+   ],
+   "id": "book-rework"
+  },
+  {
+   "title": "The One Minute Manager",
+   "author": "Ken Blanchard and Spencer Johnson",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Reads in an hour. Manages in a minute.",
+   "description": "The classic short guide to fast, simple, effective team management.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+One+Minute+Manager+Ken+Blanchard+and+Spencer+Johnson&i=stripbooks"
+    }
+   ],
+   "id": "book-the-one-minute-manager"
+  },
+  {
+   "title": "Who Moved My Cheese?",
+   "author": "Spencer Johnson",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Perfect for whoever just had their gift stolen.",
+   "description": "The classic parable about adapting to change at work and in life.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=Who+Moved+My+Cheese%3F+Spencer+Johnson&i=stripbooks"
+    }
+   ],
+   "id": "book-who-moved-my-cheese"
+  },
+  {
+   "title": "The Automatic Millionaire",
+   "author": "David Bach",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "Set it, forget it, get rich slowly.",
+   "description": "A classic one-step plan to save automatically and build personal wealth.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+Automatic+Millionaire+David+Bach&i=stripbooks"
+    }
+   ],
+   "id": "book-the-automatic-millionaire"
+  },
+  {
+   "title": "The E-Myth Revisited",
+   "author": "Michael E. Gerber",
+   "category": "Business Books",
+   "priceText": "$10–$25",
+   "quip": "For the coworker with a side hustle and big dreams.",
+   "description": "The classic on building systems so a small business can grow without you doing everything.",
+   "art": "💼",
+   "links": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/s?k=The+E-Myth+Revisited+Michael+E.+Gerber&i=stripbooks"
+    }
+   ],
+   "id": "book-the-e-myth-revisited"
   },
   {
    "title": "Project Hail Mary",
