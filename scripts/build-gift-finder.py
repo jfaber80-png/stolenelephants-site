@@ -57,7 +57,7 @@ block = f'''<!-- gift-finder:start (built by scripts/build-gift-finder.py; the p
 {chr(10).join(card(x, i) for i, x in enumerate(items))}
 </div>
 <p class="fnone" hidden>No gifts match that. <button type="button" class="fclear">Clear filters</button></p>
-<p class="aff-note">Links to stores may be affiliate links: we may earn a commission, at no extra cost to you. As an Amazon Associate, we earn from qualifying purchases. Book links open Amazon's listing for that title, where you can pick hardcover, paperback or Kindle.</p>
+<p class="aff-note">Links to stores may be affiliate links: we may earn a commission, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Book links open Amazon's listing for that title, where you can pick hardcover, paperback or Kindle.</p>
 </section>
 <!-- gift-finder:end -->'''
 s = open(PAGE).read()
